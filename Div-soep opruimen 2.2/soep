@@ -1,0 +1,14 @@
+<header>
+  <div class="logo">Festivalz</div>
+
+  <nav>
+    <a href="tickets.html'">Tickets</a>
+  </nav>
+
+  <main>
+    <h1>Line-up</h1>
+  </main>
+
+  <footer>
+    © 2026
+  </footer>
