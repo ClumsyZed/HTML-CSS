@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"name": "Website Zed",
+			"path": "../../../../Website Zed"
+		},
+		{
+			"name": "Startcode",
+			"path": "../../../Startcode"
+		},
+		{
+			"name": "Team-Project-HTML-CSS",
+			"path": "../../../GitHub/Team-Project-HTML-CSS"
+		},
+		{
+			"name": "HTML-CSS Opdrachten",
+			"path": "../.."
+		}
+	],
+	"settings": {}
+}
